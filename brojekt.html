@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="آلات موسيقية, جيتار, بيانو">
+    <link rel="stylesheet" href="تنسيق الكل .css">
+    <title>mosiqaty</title>
+
+<style>
+
+</style>
+
+</head>
+
+<body>
+
+<div class="accessibility-buttons">
+
+    <button onclick="كبر()">A+</button>
+    <button onclick="صغر()">A-</button>
+
+    <button onclick="تعتيم()">🌙</button>
+    <button onclick="تبييض()">☀️</button>
+
+    <button onclick="اقرأ()">🔊</button>
+
+</div>
+
+<header>
+    <img src="ima/image/بدون_خلفيه-removebg-preview.png" alt="logo" class="logo">
+</header>
+
+<h1 id="title">مرحبا بك في اجمل متجر موسيقى</h1>
+<h2 id="subtitle">متجر موسيقاتي</h2>
+
+<button onclick="ShowMessage()" id="clickbtn">اضغط هنا</button>
+
+<script>
+function ShowMessage(){
+    alert("اهلا بكم بموقعنا");
+}
+</script>
+
+<nav>
+    <a href="contact us.html"><img src="ima/image/تواصل.png" class="aicon" alt="ايقونة التواصل معنا"></a>
+    <a href="how we are.html"><img src="ima/image/نحن.png" class="aicon" alt="ايقونة من نحن"></a>
+    <a href="services.html"><img src="ima/image/الخدمات.png" class="aicon" alt="ايقونة الخدمات"></a>
+    <a href="special offers.html"><img src="ima/image/العروض الخاصه.png" class="aicon" alt="العروض الخاصة"></a>
+    <a href="gif.html"><img src="ima/image/الهدايا.png" class="aicon" alt="ايقونة الهدايا"></a>
+    <a href="shop.html"><img src="ima/image/المتجر.png" class="aicon" alt="ايقونة المتجر"></a>
+    <a href="brojekt.html"><img src="ima/image/الرئيسيه.png" class="aicon" alt="ايقونة الرئيسية"></a>
+</nav>
+
+<p id="abouttitle">تعريف عن موقعنا</p>
+
+<p id="abouttext">
+يعد هذا الموقع هو الوجهة الأنسب لكل محبي الموسيقى والأدوات الموسيقية...
+</p>
+
+<table border="1">
+
+<tr>
+    <th id="iconname">اسم الأيقونة</th>
+    <th id="iconcontent">محتواها</th>
+</tr>
+
+<tr>
+    <td id="home1">الصفحة الرئيسية</td>
+    <td id="home2">تعطي نبذة عن الموقع وما يحتويه</td>
+</tr>
+
+<tr>
+    <td id="services1">الخدمات</td>
+    <td id="services2">عرض الخدمات التي يقدمها الموقع</td>
+</tr>
+
+<tr>
+    <td id="offers1">العروض الخاصة</td>
+    <td id="offers2">عرض الخصومات والعروض</td>
+</tr>
+
+<tr>
+    <td id="gift1">الهدايا</td>
+    <td id="gift2">أفكار ومنتجات للهدايا</td>
+</tr>
+
+<tr>
+    <td id="cart1">سلة الطلب</td>
+    <td id="cart2">عرض المنتجات التي يريدها العميل</td>
+</tr>
+
+<tr>
+    <td id="about1">من نحن</td>
+    <td id="about2">معلومات عن الموقع لزيادة المصداقية</td>
+</tr>
+
+<tr>
+    <td id="contact1">تواصل معنا</td>
+    <td id="contact2">طرق التواصل مع الموقع</td>
+</tr>
+
+</table>
+
+<p>
+يعد هذا الموقع منصة إلكترونية لمتجر موسيقي تهدف إلى عرض وبيع الأدوات والخدمات الموسيقية بطريقة منظمة وسهلة الاستخدام حيث يتم تقسيم المحتوى إلى صفحات متعددة لتسهيل الوصول إلى المعلومات والمنتجات بسرعة كما يساعد الموقع المستخدم على اختيار المنتجات من خلال تصنيفها وعرضها مع الصور والأسعار قبل وبعد الخصم بالإضافة إلى توفير معلومات عن الخدمات والموظفين مما يعزز المصداقية والشفافية ويهدف الموقع بشكل عام إلى تحسين تجربة المستخدم من خلال التنظيم والوضوح ودعم سهولة التصفح لجميع الفئات.
+</p>
+
+<footer>
+    <p>ان حدثت مشكلة فلا تتردد بالاتصال على الارقام التالية</p>
+    <p>22365015894</p>
+    <p>78879655862</p>
+</footer>
+<script>
+
+let الحجم = 100;
+
+function كبر() {
+    if (الحجم < 150) {
+        الحجم += 10;
+
+        document.body.style.transform =
+            "scale(" + الحجم / 100 + ")";
+
+        document.body.style.transformOrigin =
+            "top left";
+    }
+}
+
+function صغر() {
+    if (الحجم > 70) {
+        الحجم -= 10;
+
+        document.body.style.transform =
+            "scale(" + الحجم / 100 + ")";
+
+        document.body.style.transformOrigin =
+            "top left";
+    }
+}
+
+/* الوضع الليلي */
+function تعتيم() {
+    document.body.classList.add("dark");
+}
+
+function تبييض() {
+    document.body.classList.remove("dark");
+}
+
+/* قراءة النصوص */
+function اقرأ() {
+
+    speechSynthesis.cancel();
+
+    let النص = document.body.innerText;
+
+    let قراءة = new SpeechSynthesisUtterance(النص);
+
+    قراءة.lang = "ar-SA";
+
+    speechSynthesis.speak(قراءة);
+}
+
+</script>
+
+</body>
+</html>

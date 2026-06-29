@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="آلات موسيقية, جيتار, بيانو">
+    <link rel="stylesheet" href="تنسيق الكل .css">
+
+    <title>who are we</title>
+
+<style>
+
+</style>
+
+</head>
+
+<body>
+
+<div class="accessibility-buttons">
+
+<button onclick="كبر()">A+</button>
+<button onclick="صغر()">A-</button>
+
+<button onclick="تعتيم()">🌙</button>
+<button onclick="تبييض()">☀️</button>
+    <button onclick="اقرأ()">🔊</button>
+
+</div>
+
+<header>
+    <img src="ima/image/بدون_خلفيه-removebg-preview.png" alt="logo" class="logo">
+</header>
+
+<button onclick="ShowMessage()" data-key="buttonText">اضغط هنا</button>
+
+<script>
+
+function ShowMessage(){
+  alert(" انهم من افضل العملاء اللذين لدينا ");
+
+
+}
+
+</script>
+
+<nav>
+    <a href="contact us.html"></a>
+    <a href="contact us.html"><img src="ima/image/تواصل.png" class="aicon" alt="ايقونة التواصل معنا"></a>
+    <a href="how we are.html"><img src="ima/image/نحن.png" class="aicon" alt="ايقونة من نحن"></a>
+    <a href="services.html"><img src="ima/image/الخدمات.png" class="aicon" alt="ايقونة الخدمات"></a>
+    <a href="special offers.html"><img src='ima/image/العروض الخاصه.png' class="aicon" alt="العروض الخاصه"></a>
+    <a href="gif.html"><img src="ima/image/الهدايا.png" class="aicon" alt="ايقونة الهدايا"></a>
+    <a href="shop.html"><img src="ima/image/المتجر.png" class="aicon" alt="ايقونة المتجر"></a>
+    <a href="brojekt.html"><img src="ima/image/الرئيسيه.png" class="aicon" alt="ايقونة الرئيسية"></a>
+</nav>
+
+
+
+<p data-key="title1">و من ابرز عمالنا و موظفينا</p>
+
+<table class="employees">
+
+    <tr>
+        <th data-key="name">الاسم</th>
+        <th data-key="job">الوظيفة</th>
+        <th data-key="tasks">المهام</th>
+    </tr>
+
+    <tr>
+        <td data-key="ahmad">أحمد</td>
+        <td data-key="job1">مدير مبيعات</td>
+        <td data-key="task1">
+            إدارة المبيعات والتعامل مع الزبائن و باحسن تعامل
+        </td>
+    </tr>
+
+    <tr>
+        <td data-key="sara">سارة</td>
+        <td data-key="job2">موظفة آلات موسيقية</td>
+        <td data-key="task2">
+            مساعدة العملاء باختيار الآلات الموسيقية
+        </td>
+    </tr>
+
+    <tr>
+        <td data-key="omar">عمر</td>
+        <td data-key="job3">موظف صيانة</td>
+        <td data-key="task3">
+            فحص وصيانة الأدوات الموسيقية بجودة عاليه
+        </td>
+    </tr>
+
+    <tr>
+        <td data-key="layan">ليان</td>
+        <td data-key="job4">موصلة طلبات</td>
+        <td data-key="task4">
+            توصيل الطلبات بسرعة و أمان
+        </td>
+    </tr>
+
+</table>
+
+<p data-key="title2">و هنا تعريف سريع عن الموقع</p>
+
+<p data-key="about">
+يضم متجرنا فريقًا مميزًا من الموظفين ذوي الخبرة
+والاهتمام بعالم الموسيقى، حيث يعمل الجميع بروح
+تعاونية لتقديم أفضل خدمة ممكنة للعملاء.
+يهتم فريقنا بمساعدة الزبائن في اختيار الأدوات
+الموسيقية المناسبة لهم، بالإضافة إلى تقديم النصائح
+والمعلومات المتعلقة بالمنتجات المختلفة.
+كما يسعى الموظفون دائمًا إلى تطوير مهاراتهم
+ومتابعة أحدث الأدوات والتقنيات الموسيقية من أجل
+توفير تجربة مريحة وممتعة لجميع المستخدمين.
+</p>
+
+<footer>
+
+    <p data-key="footer">
+        ان حدثت مشكلة فلا تتردد بالاتصال على الارقام التالية
+    </p>
+
+    <p>22365015894خلوي</p>
+    <p>78879655862ارضي</p>
+
+</footer>
+
+<script>
+function تعتيم() {
+    document.body.classList.add("dark");
+}
+
+function تبييض() {
+    document.body.classList.remove("dark");
+}
+
+function اقرأ() {
+
+    const speech = new SpeechSynthesisUtterance();
+
+    const text = document.body.innerText;
+
+    speech.text = text;
+
+    speech.lang = "ar-SA";
+
+    window.speechSynthesis.speak(speech);
+}
+
+function arabic() {
+
+    document.documentElement.lang = "ar";
+
+    document.querySelectorAll("[data-key]").forEach(el => {
+
+        let key = el.getAttribute("data-key");
+
+        if (texts.ar[key]) {
+            el.innerText = texts.ar[key];
+        }
+
+    });
+
+}
+
+
+
+
+</script>
+
+</body>
+</html>

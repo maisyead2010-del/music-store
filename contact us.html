@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="keywords" content="آلات موسيقية, جيتار, بيانو">
+<link rel="stylesheet" href="تنسيق الكل .css">
+
+<title>contact us</title>
+
+<style>
+
+</style>
+</head>
+
+<body>
+
+<div class="accessibility-buttons">
+
+<button onclick="كبر()">A+</button>
+<button onclick="صغر()">A-</button>
+<button onclick="تعتيم()">🌙</button>
+<button onclick="تبييض()">☀️</button>
+    <button onclick="اقرأ()">🔊</button>
+
+</div>
+
+<header>
+    <img src="ima/image/بدون_خلفيه-removebg-preview.png" alt="logo" class="logo">
+    
+</header>
+
+
+<button onclick="ShowMessage()">اضغط هنا</button>
+
+<script>
+function ShowMessage(){
+  alert(" ان اردت ان تتواصل معنا فنحن نمنحك جميع الوسائل للتواصل");
+}
+</script>
+
+<nav>
+    <a href="contact us.html"><img src="ima/image/تواصل.png" class="aicon"></a>
+    <a href="how we are.html"><img src="ima/image/نحن.png" class="aicon"></a>
+    <a href="services.html"><img src="ima/image/الخدمات.png" class="aicon"></a>
+    <a href="special offers.html"><img src="ima/image/العروض الخاصه.png" class="aicon"></a>
+    <a href="gif.html"><img src="ima/image/الهدايا.png" class="aicon"></a>
+    <a href="shop.html"><img src="ima/image/المتجر.png" class="aicon"></a>
+    <a href="brojekt.html"><img src="ima/image/الرئيسيه.png" class="aicon"></a>
+</nav>
+
+<p>
+ان كنت تريد ان تستفسر او ان تتواصل معنا فقط ادخل على مواقعنا الالكترونية او عن طريق الهاتف و البريد الالكتروني
+</p>
+
+<div class="social">
+
+    <a href="https://wa.me/962XXXXXXXXX" target="_blank">
+        <img src="مواقع/wats.jpeg" alt="واتساب" >
+    </a>
+
+    <a href="https://m.me/USERNAME" target="_blank">
+        <img src="مواقع/mas.jpeg" alt="ماسنجر">
+    </a>
+
+    <a href="https://instagram.com/USERNAME" target="_blank">
+        <img src="مواقع/insta.jpeg" alt="انستقرام">
+    </a>
+
+    <a href="https://twitter.com/USERNAME" target="_blank">
+        <img src="مواقع/toe.jpeg" alt="تويتر">
+    </a>
+
+</div>
+
+<p id="messageBox"></p>
+
+<form class="contact-form" onsubmit="return validateForm()">
+
+    <input type="text" id="firstName" placeholder="الاسم الأول" required>
+
+    <input type="text" id="lastName" placeholder="الاسم الثاني" required>
+
+    <input type="email" placeholder="البريد الإلكتروني" required>
+
+    <input type="tel" id="phone" placeholder="رقم الهاتف" required>
+
+    <button type="submit"> إرسال </button>
+
+</form>
+
+<footer>
+
+    <p>ان حدثت مشكلة فلا تتردد بالاتصال على الارقام التالية</p>
+
+    <p>22365015894 خلوي</p>
+    <p>78879655862 ارضي</p>
+
+</footer>
+
+<script>
+function تعتيم() {
+    document.body.classList.add("dark");
+}
+
+function تبييض() {
+    document.body.classList.remove("dark");
+}
+
+function اقرأ() {
+
+    const speech = new SpeechSynthesisUtterance();
+
+    const text = document.body.innerText;
+
+    speech.text = text;
+
+    speech.lang = "ar-SA";
+
+    window.speechSynthesis.speak(speech);
+}
+
+function arabic() {
+
+    document.documentElement.lang = "ar";
+
+    document.querySelectorAll("[data-key]").forEach(el => {
+
+        let key = el.getAttribute("data-key");
+
+        if (texts.ar[key]) {
+            el.innerText = texts.ar[key];
+        }
+
+    });
+
+}
+</script>
+
+</body>
+</html>

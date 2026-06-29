@@ -1,0 +1,622 @@
+/*العنوان 1*/
+h1 {
+    color: #050e44;
+    text-align: center;
+    /*بالنص*/
+    font-size: 45px;
+}
+/*العنوان2*/
+h2 {
+    font-size: 32px;
+    color: #2e3d53;
+    text-align: center;
+}
+/* شريط التنقل بين الصفحات */
+nav {
+    /*ليترتبوا تحت بعض*/
+    display: flex;
+    /*كي تكون كلهم بالنص مو مالي لجهه معينه */
+    justify-content: center;
+    /*لون الخلفيه */
+    background: #536080;
+
+}
+
+nav a {
+    color: white;
+    padding: 6px 10px;
+}
+
+nav a:hover {
+    background-color: #9bb1cf;
+    color: #fff;
+}
+
+/*حجم الايقونه */
+.aicon{
+    padding: 5px 10px;
+}
+
+
+p {
+
+    font-size: 22px;
+    color: #2b354e;
+    /*يكون بالنص*/
+    text-align: center;
+}
+
+
+footer {
+    background-color: #536080; 
+    padding: 30px;
+}
+
+footer p{
+     font-size: 22px;
+    color: #0b0d1a;
+    text-align: center;
+}
+
+
+.logo {
+    width: 100px;
+    /*كرمال يكون له مساحته الخاصه */
+    display: block;    
+}
+
+
+/*الجدول*/
+table {
+    width: 70%;
+    /*حجمه*/
+    margin: 30px auto;
+    /*انه بالنص*/
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: rgb(24, 33, 84);
+    color: #E6E6E6;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/*  الصور */
+img {
+    width: 250px;
+        display: block;
+
+    /*لنسنترهم يكونوا بالنص*/
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.video{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ادواتموسيقيه {
+     display: flex;
+     /*هاد بخلي كل شي بمحله و بالنص*/
+    justify-content: space-evenly;
+ }
+
+.ادواتموسيقية { 
+    width: 200px;
+    /*الحجم*/
+     padding: 35px;
+      background-color: #536080;
+      /*الحواف*/
+       border-radius: 10px;
+        display: flex;
+        /*ان كل شي يكون تحت بعضه*/
+         flex-direction: column;
+         /*كرمال الخط الي بكون تحت النص يروح*/
+        text-decoration: none;
+         } 
+
+
+         
+.ادواتموسيقية img {
+     width: 80px; 
+    } 
+
+    
+ .ادواتموسيقية p {
+     color: rgb(187, 189, 254); 
+    } 
+ 
+ .ادواتموسيقية_m p {
+     color: rgb(187, 189, 254); 
+    } 
+.ادواتموسيقية p:hover {
+     color: #6d8cb8;
+      transform: scale(1.1);
+     }
+
+     .ادواتموسيقية_m p:hover {
+     color: #6d8cb8;
+      transform: scale(1.1);
+     }
+
+.ادواتموسيقيه { 
+     margin: 70px auto;
+
+}
+
+
+.ادواتموسيقية_aaa{ 
+    width: 200px;
+     padding: 40px;
+      background-color: #536080;
+       border-radius: 10px;
+        display: flex;
+         flex-direction: column;
+          text-decoration: none;
+         } 
+
+
+
+ .ادواتموسيقية_aaa p {
+     color: rgb(187, 189, 254); 
+    } 
+
+
+.ادواتموسيقية_aaa img{
+         width: 45px; 
+}
+
+     .ادواتموسيقية_aaaa { 
+    width: 200px;
+     padding: 40px;
+      background-color: #536080;
+       border-radius: 10px;
+        display: flex;
+         flex-direction: column;
+          text-decoration: none;
+         } 
+
+         
+.ادواتموسيقية_aaaa img{
+         width: 80px; 
+}
+ 
+.ادواتموسيقية_aaaa p {
+     color: rgb(187, 189, 254); 
+    } 
+
+    
+.ادواتموسيقية_aaaa p:hover {
+     color: #6d8cb8;
+      transform: scale(1.1);
+     }
+
+
+
+
+     .ادواتموسيقية_aa { 
+    width: 200px;
+     padding: 40px;
+      background-color: #536080;
+       border-radius: 10px;
+        display: flex;
+         flex-direction: column;
+          text-decoration: none;
+         } 
+
+         
+.ادواتموسيقية_aa img{
+         width: 80px; 
+}
+ 
+.ادواتموسيقية_aa p {
+     color: rgb(187, 189, 254); 
+    } 
+
+    
+.ادواتموسيقية_aa p:hover {
+     color: #6d8cb8;
+      transform: scale(1.1);
+     }
+
+
+
+
+
+
+
+
+     
+.ادواتموسيقية_aa{ 
+    width: 200px;
+     padding: 30px;
+      background-color: #536080;
+       border-radius: 10px;
+        display: flex;
+         flex-direction: column;
+          text-decoration: none;
+         } 
+
+
+
+.ادواتموسيقيةs{ 
+    width: 200px;
+     padding: 30px;
+      background-color: #536080;
+       border-radius: 10px;
+        display: flex;
+         flex-direction: column;
+          text-decoration: none;
+         } 
+
+    
+.ادواتموسيقيةaaaaa p {
+     color: rgb(187, 189, 254); 
+    } 
+
+
+.ادواتموسيقيةs img {
+     width: 70px; 
+    } 
+
+            
+.ادواتموسيقيةaa p {
+     color: rgb(187, 189, 254); 
+    } 
+.ادواتموسيقيةss p {
+     color: rgb(187, 189, 254); 
+    } 
+.ادواتموسيقيةss p {
+     color: rgb(187, 189, 254); 
+    } 
+.ادواتموسيقيةm p {
+     color: rgb(187, 189, 254); 
+    } 
+    
+.ادواتموسيقيةs p {
+     color: rgb(187, 189, 254); 
+    } 
+
+.ادواتموسيقيةs p:hover {
+     color: #6d8cb8;
+      transform: scale(1.1);
+     }
+
+      
+.ادواتموسيقيةm p:hover {
+     color: #6d8cb8;
+      transform: scale(1.1);
+     }
+.ادواتموسيقيةss{ 
+    width: 200px;
+     padding: 30px;
+      background-color: #536080;
+       border-radius: 10px;
+        display: flex;
+         flex-direction: column;
+          text-decoration: none;
+         } 
+
+
+     
+.ادواتموسيقية_m p:hover {
+     color: #6d8cb8;
+      transform: scale(1.1);
+     }
+
+.ادواتموسيقيةss img {
+     width: 120px; 
+    } 
+
+
+    
+.ادواتموسيقيةss p {
+     color: rgb(187, 189, 254); 
+    } 
+
+.ادواتموسيقيةss p:hover {
+     color: #6d8cb8;
+      transform: scale(1.1);
+     }
+
+.ادواتموسيقية_aa p:hover {
+     color: #6d8cb8;
+      transform: scale(1.1);
+     }
+          
+.ادواتموسيقيةm p:hover {
+     color: #6d8cb8;
+      transform: scale(1.1);
+     } 
+
+.ادواتموسيقيةsss{ 
+    width: 200px;
+     padding: 30px;
+      background-color: #536080;
+       border-radius: 10px;
+        display: flex;
+         flex-direction: column;
+          text-decoration: none;
+         } 
+
+     
+.ادواتموسيقيةsss img {
+     width: 130px; 
+    } 
+
+  
+.ادواتموسيقيةm{ 
+    width: 200px;
+     padding: 30px;
+      background-color: #536080;
+       border-radius: 10px;
+        display: flex;
+         flex-direction: column;
+          text-decoration: none;
+         } 
+
+     
+.ادواتموسيقيةm img {
+     width: 130px; 
+    } 
+       
+.ادواتموسيقيةm p {
+     color: rgb(187, 189, 254); 
+    } 
+
+.ادواتموسيقيةm p:hover {
+     color: #6d8cb8;
+      transform: scale(1.1);
+     }
+.ادواتموسيقيةsss p {
+     color: rgb(187, 189, 254); 
+    } 
+
+.ادواتموسيقيةsss p:hover {
+     color: #6d8cb8;
+      transform: scale(1.1);
+     }
+
+.ادواتموسيقية_aa img{
+         width: 45px; 
+}
+
+ .ادواتموسيقية_aa p {
+     color: rgb(187, 189, 254); 
+    } 
+
+.ادواتموسيقية_aa p:hover {
+     color: #bad3f6;
+      transform: scale(1.1);
+     }
+
+
+.ادواتموسيقيه { 
+     margin: 70px auto;
+
+}
+
+
+.ادواتموسيقية_aa p:hover {
+     color: #bad3f6;
+      transform: scale(1.1);
+     }
+
+.ادواتموسيقية_m img{
+         width: 40px; 
+}
+
+.ادواتموسيقية_m p:hover {
+     color: #bad3f6;
+      transform: scale(1.1);
+     }
+
+.ادواتموسيقية_m p {
+     color: #bad3f6;
+      transform: scale(1.1);
+     }
+
+.ادواتموسيقية_m { 
+    width: 200px;
+     padding: 30px;
+      background-color: #536080;
+       border-radius: 10px;
+        display: flex;
+         flex-direction: column;
+          text-decoration: none;
+         } 
+
+.aicon{
+    width: 140px;    
+}
+
+.box {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    
+}
+
+.bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+}
+
+.box p, 
+.box label {
+    color: rgb(0, 0, 0);
+        font-size: 52px;
+
+}
+
+
+.social {
+    display: flex;    
+            /* يخليهم جنب بعض */
+    justify-content: center;
+      /* بالنص */
+    gap: 15px;     
+       /* مسافة بينهم */
+    margin: 20px;
+}
+
+.social img {
+    width: 55px;             
+     /*  حجم  */
+    height: 60px;
+    cursor: pointer;
+}
+
+.social img:hover {
+    transform: scale(1.1);    /* يكبر شوي لما تمرري الماوس */
+}
+/*  الفورم */
+.contact-form {
+    width: 600px;
+    /*طوله*/
+    margin: 50px auto;
+    /*ان وين يميل*/
+    padding: 50px;
+    background: rgb(190, 208, 242);
+    border-radius: 10px;
+    /*حافه*/
+    box-shadow: 0 8px 25px rgba(3, 58, 79, 0.558);
+    display: flex;
+    flex-direction: column;
+    /*تحت بعض كلهم*/
+    gap: 20px;
+    /*مسافه */
+
+    padding: 10px;
+    font-size: 14px;
+
+}
+
+/* الادخال*/
+.contact-form input {
+    /*بخلي في مسافه بين النص و الحواف */
+
+    padding: 15px;
+    /*مده حده الزاويه*/
+    border-radius: 12px;
+    font-size: 20px;
+    
+}
+
+
+/* تاع الادخال  الزر */
+.contact-form button {
+    /*بخلي في مسافه بين النص و الحواف */
+    padding: 12px;
+    background: linear-gradient(135deg, #536080, #3f5b82);
+    color: white;
+        /*مده حده الزاويه*/
+
+    border-radius: 15px;
+    font-size: 18px;
+}
+
+.contact-form button:hover {
+    box-shadow: 0.3px 6px rgba(0,0,0,0.2);
+}
+.contact-form input {
+      /* 🟢 الكتابة من اليمين */
+    direction: rtl;    
+    /* 🟢 النص يبلش من اليمين */
+    text-align: right;   
+}
+
+/*العروض*/
+.offers-container {
+    /*كي يكون في مسافه جمب بعض*/
+    display: flex;
+    /*مشان يخلي بالنص*/
+    justify-content: center;
+    /*مسافه بين الايقونات*/
+    gap: 25px;
+    /*مسافه من تحت */
+    margin-bottom: 25px;
+}
+
+
+     
+.ادواتموسيقيه { 
+     margin: 70px auto;
+
+}
+
+
+/* الوضع الليلي */
+.dark{
+    background: #111;
+    color: white;
+}
+
+/* تغيير لون النصوص وقت التعتيم */
+.dark h1,
+.dark h2,
+.dark h3,
+.dark p,
+.dark a,
+.dark span,
+.dark li{
+    color: white;
+}
+
+
+/* أزرار إمكانية الوصول */
+.accessibility-buttons{
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    display: flex;
+    gap: 10px;
+    z-index: 999;
+}
+
+.accessibility-buttons button{
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* الوضع الليلي */
+.dark{
+    background: #111;
+    color: white;
+}
+
+.dark h1,
+.dark h2,
+.dark p,
+.dark td,
+.dark th,
+.dark a,
+.dark button{
+    color: white;
+}
+
+/* سلاسة التغيير */
+body{
+    transition: 0.3s;
+    font-size: 16px;
+}
+
+button{
+    font-size: 20px;
+    font-weight: bold;
+}
